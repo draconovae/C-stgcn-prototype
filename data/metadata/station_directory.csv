@@ -1,0 +1,16 @@
+station_id,station_name,lat,lon,station_type,base_traffic_weight,base_industrial_weight
+DL001,Anand Vihar CPCB,28.6476,77.3158,Industrial,0.75,0.90
+DL002,ITO CPCB,28.6286,77.2410,Traffic,0.95,0.30
+DL003,R K Puram DPCC,28.5648,77.1867,Residential,0.40,0.15
+DL004,Punjabi Bagh DPCC,28.6683,77.1167,Residential,0.45,0.25
+DL005,Mandir Marg DPCC,28.6341,77.2005,Residential,0.35,0.10
+DL006,Dwarka Sector 8 DPCC,28.5710,77.0719,Traffic,0.80,0.20
+DL007,Bawana DPCC,28.7765,77.0511,Industrial,0.50,0.95
+DL008,Wazirpur DPCC,28.6998,77.1654,Industrial,0.65,0.85
+DL009,Okhla Phase 2 DPCC,28.5447,77.2647,Industrial,0.70,0.80
+DL010,Siri Fort CPCB,28.5504,77.2159,Residential,0.30,0.10
+DL011,Jahangirpuri DPCC,28.7325,77.1706,Traffic,0.85,0.45
+DL012,Ashok Vihar DPCC,28.6953,77.1816,Residential,0.55,0.35
+DL013,Vivek Vihar DPCC,28.6723,77.3152,Traffic,0.80,0.40
+DL014,Narela DPCC,28.8228,77.1019,Industrial,0.40,0.85
+DL015,Lodhi Road IITM,28.5918,77.2273,Residential,0.25,0.10
